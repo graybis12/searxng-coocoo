@@ -1,0 +1,21 @@
+use_default_settings: true
+general:
+  debug: false
+  instance_name: "CoocooSearch API"
+search:
+  safe_search: 0
+  formats:
+    - json
+server:
+  secret_key: "coocoo_secret_key_2026"
+  limiter: false
+  image_proxy: true
+  default_http_headers:
+    X-Content-Type-Options: nosniff
+    X-Download-Options: noopen
+    X-Robots-Tag: noindex, nofollow
+    Referrer-Policy: no-referrer
+    Access-Control-Allow-Origin: "*"
+    Access-Control-Allow-Methods: "GET, OPTIONS"
+ui:
+  static_use_hash: true
